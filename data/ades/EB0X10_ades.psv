@@ -1,0 +1,22 @@
+# version=2022
+# observatory
+! mpcCode 273
+! name Euclid (Station 273) + CTIO Blanco 4m DECam (Station W84 for EB0-TURN-03)
+# submitter
+! name D. Jimenez Alba
+! institution Independent / Claudestronomy
+# observers
+! name ESA Euclid Consortium VIS Team; CTIO DECam 2024B-416996
+# measurers
+! name D. Jimenez Alba
+# comment
+! line Public ESA Euclid DR1 Ecliptic Strip beta = 0.0 deg (144/144 visits, obs_id 66202-66350,
+! line 2023-12-23 to 2023-12-31 UTC) + CTIO DECam 2024-09-25 & 2024-10-01 (EB0-TURN-03).
+! line Exact flux-weighted 4-dither VIS exposure midpoints from ESA ivoa.obscore.
+! line TRUE-ICRF JPL Horizons Euclid (-680) geocentric vectors (ICRF_KM, ctr=399).
+! line EB0X10 (EB0X-10, r_min3s=14.8 AU, best_D=30.0 AU, r_circ=45.6 AU, I_E=26.08).
+trkSub|obsSubID|mode|stn|sys|ctr|pos1|pos2|pos3|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|band|notes|logSNR|exp|remarks
+EB0X10|EUC_66207_00|CCD|273|ICRF_KM|399|-618853.4239|1277529.1692|870798.5940|2023-12-24T03:21:47.694Z|6.5134624|3.5186848|0.020|0.020|Gaia3|26.17|w||1.12|2421|Euclid_DR1_VIS_Beta0 oid=66207 IE_AB=26.17
+EB0X10|EUC_66210_01|CCD|273|ICRF_KM|399|-620545.7829|1276804.6564|871901.2797|2023-12-24T07:06:11.717Z|6.5136050|3.5185332|0.020|0.020|Gaia3|26.12|w||1.23|2421|Euclid_DR1_VIS_Beta0 oid=66210 IE_AB=26.12
+EB0X10|EUC_66213_02|CCD|273|ICRF_KM|399|-622227.9000|1276077.2551|872994.9744|2023-12-24T10:50:35.741Z|6.5137725|3.5183683|0.020|0.020|Gaia3|26.03|w||1.27|2421|Euclid_DR1_VIS_Beta0 oid=66213 IE_AB=26.03
+EB0X10|EUC_66216_03|CCD|273|ICRF_KM|399|-623905.0148|1275344.5858|874083.1066|2023-12-24T14:35:43.166Z|6.5139409|3.5182269|0.020|0.020|Gaia3|26.04|w||1.23|2511|Euclid_DR1_VIS_Beta0 oid=66216 IE_AB=26.04

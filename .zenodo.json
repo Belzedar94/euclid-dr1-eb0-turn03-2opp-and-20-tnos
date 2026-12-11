@@ -1,0 +1,22 @@
+{
+  "title": "EB0-TURN-03 (2-Opp 67.1 AU Space+Ground Lock) + 20 Euclid DR1 \u03b2=0\u00b0 4-Band Space-IR TNOs (v1.0.0)",
+  "upload_type": "dataset",
+  "description": "Offline-reproducible priority-lock release of 21 verified novel Euclid DR1 ecliptic-plane (beta=0.0 deg) outer Solar System worlds (104 astrometric epochs across MPC Station 273 & W84), highlighted by EB0-TURN-03 (6-epoch, 2-opposition 283-day Euclid+CTIO DECam orbit lock at r=67.10 AU, a>50.5 AU at 3-sigma, i=17.81 deg, 6-band VIS+Y/J/H+r/i) plus 20 TRUE-ICRF 5-body curvature-verified and 4-band NISP-confirmed extension worlds.",
+  "creators": [
+    {
+      "name": "Jim\u00e9nez Alba, David",
+      "affiliation": "Independent / Claudestronomy"
+    }
+  ],
+  "keywords": [
+    "Euclid DR1",
+    "CTIO DECam",
+    "Trans-Neptunian Objects",
+    "MPC 273",
+    "MPC W84",
+    "NISP"
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-12"
+}

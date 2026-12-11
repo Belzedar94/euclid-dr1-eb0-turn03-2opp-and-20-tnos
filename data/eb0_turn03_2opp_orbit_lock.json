@@ -1,0 +1,338 @@
+{
+  "audit_utc": "2026-12-11T23:23:15Z",
+  "id": "EB0-TURN-03",
+  "arc_days": 282.921,
+  "n_epochs": 6,
+  "euc_rms_mas": 19.48,
+  "decam_rms_arcsec": 0.083,
+  "residuals_arcsec": [
+    {
+      "dRA": 0.0012,
+      "dDec": -0.0001
+    },
+    {
+      "dRA": -0.0187,
+      "dDec": 0.0174
+    },
+    {
+      "dRA": -0.0052,
+      "dDec": 0.0002
+    },
+    {
+      "dRA": 0.0229,
+      "dDec": -0.0176
+    },
+    {
+      "dRA": -0.0339,
+      "dDec": 0.0944
+    },
+    {
+      "dRA": 0.0207,
+      "dDec": -0.0587
+    }
+  ],
+  "elements_best": {
+    "a": 51.5567,
+    "e": 0.3551,
+    "q": 33.2499,
+    "inc": 17.835,
+    "node": 186.4049,
+    "argp": 24.3471,
+    "M": 137.3589,
+    "r_now": 67.1
+  },
+  "posterior": {
+    "n_clones": 2500,
+    "f_bound": 0.6124,
+    "p_sednoid": 0.0,
+    "p_extreme_detached": 0.0,
+    "a": {
+      "p0135": 50.50290941384331,
+      "p0227": 50.64166926758808,
+      "p16": 51.62370872996313,
+      "p50": 63.4477826461872,
+      "p84": 125.14820166841751,
+      "p9772": 621.0413619351966,
+      "p9986": 9913.125363150002
+    },
+    "q": {
+      "p0135": 21.808308260329365,
+      "p0227": 22.317305529886976,
+      "p16": 24.99804259548496,
+      "p50": 29.542464458509425,
+      "p84": 33.48622495997243,
+      "p9772": 34.28788565769237,
+      "p9986": 34.46731028532569
+    },
+    "e": {
+      "p0135": 0.3220952935174714,
+      "p0227": 0.32598133459401757,
+      "p16": 0.35051774278103387,
+      "p50": 0.5334910857657176,
+      "p84": 0.799552813727071,
+      "p9772": 0.9639235128009441,
+      "p9986": 0.9976180037252105
+    },
+    "inc": {
+      "p0135": 17.515163908405036,
+      "p0227": 17.55165774092911,
+      "p16": 17.646734341807363,
+      "p50": 17.810499480879407,
+      "p84": 17.977886932408747,
+      "p9772": 18.06906163088804,
+      "p9986": 18.109354349841286
+    },
+    "nonlinear_dchi2_median": 15.636603666083435
+  },
+  "holdouts": {
+    "holdout_Sep25_from_Euc+Oct01": {
+      "dRA_as": -3.858,
+      "dDec_as": -1.01,
+      "offset_as": 3.988,
+      "pred_sigma_as": 3.789,
+      "z_score": 1.05
+    },
+    "holdout_Oct01_from_Euc+Sep25": {
+      "dRA_as": 3.78,
+      "dDec_as": 0.947,
+      "offset_as": 3.897,
+      "pred_sigma_as": 3.554,
+      "z_score": 1.1
+    }
+  },
+  "gate_v0": {
+    "2024-09-25_N29": {
+      "distant_txt": {
+        "n_catalog": 9551,
+        "is_known": false,
+        "nearest_sep_arcsec": 1432.13,
+        "nearest_object": {
+          "mjd": 60579.1213,
+          "name": "2013 RV157",
+          "packed_id": "K13RF7V",
+          "a_au": 68.06,
+          "q_au": 33.85,
+          "sep_arcsec": 1432.13
+        },
+        "top_matches": [
+          {
+            "mjd": 60579.1213,
+            "name": "2013 RV157",
+            "packed_id": "K13RF7V",
+            "a_au": 68.06,
+            "q_au": 33.85,
+            "sep_arcsec": 1432.13
+          },
+          {
+            "mjd": 60579.1213,
+            "name": "2016 RR82",
+            "packed_id": "K16R82R",
+            "a_au": 43.91,
+            "q_au": 42.0,
+            "sep_arcsec": 2335.95
+          }
+        ]
+      },
+      "mpchecker": {
+        "status": "OK",
+        "n_hits": 8,
+        "slow_hits_lt5ashr": [],
+        "nearest": {
+          "name": "(224746) 2006 DP67",
+          "mag": 19.0,
+          "sep_as": 187.4,
+          "vx_as_hr": -26.0,
+          "vy_as_hr": -19.0,
+          "v_tot_as_hr": 32.2
+        }
+      },
+      "skybot_w84": {
+        "n_total": 14,
+        "nearest": [
+          {
+            "name": "2006 DP67",
+            "class": "MB>Outer",
+            "mv": "19.3",
+            "sep_as": 186.7,
+            "v_tot": 32.83
+          },
+          {
+            "name": "2015 BD482",
+            "class": "MB>Outer",
+            "mv": "21.4",
+            "sep_as": 220.4,
+            "v_tot": 30.11
+          },
+          {
+            "name": "2002 QQ89",
+            "class": "MB>Inner",
+            "mv": "21.3",
+            "sep_as": 254.3,
+            "v_tot": 37.51
+          }
+        ],
+        "slow": []
+      },
+      "skydex_hits": [],
+      "orbitsift_known": false
+    },
+    "2024-10-01_N23": {
+      "distant_txt": {
+        "n_catalog": 9551,
+        "is_known": false,
+        "nearest_sep_arcsec": 1298.26,
+        "nearest_object": {
+          "mjd": 60585.1141,
+          "name": "2013 RV157",
+          "packed_id": "K13RF7V",
+          "a_au": 68.06,
+          "q_au": 33.85,
+          "sep_arcsec": 1298.26
+        },
+        "top_matches": [
+          {
+            "mjd": 60585.1141,
+            "name": "2013 RV157",
+            "packed_id": "K13RF7V",
+            "a_au": 68.06,
+            "q_au": 33.85,
+            "sep_arcsec": 1298.26
+          },
+          {
+            "mjd": 60585.1141,
+            "name": "2016 RR82",
+            "packed_id": "K16R82R",
+            "a_au": 43.91,
+            "q_au": 42.0,
+            "sep_arcsec": 2402.97
+          }
+        ]
+      },
+      "mpchecker": {
+        "status": "OK",
+        "n_hits": 5,
+        "slow_hits_lt5ashr": [],
+        "nearest": {
+          "name": "(326031) 2010 XR25",
+          "mag": 20.7,
+          "sep_as": 364.0,
+          "vx_as_hr": -28.0,
+          "vy_as_hr": -17.0,
+          "v_tot_as_hr": 32.8
+        }
+      },
+      "skybot_w84": {
+        "n_total": 11,
+        "nearest": [
+          {
+            "name": "2010 XR25",
+            "class": "MB>Outer",
+            "mv": "20.8",
+            "sep_as": 361.2,
+            "v_tot": 33.14
+          },
+          {
+            "name": "2004 RC233",
+            "class": "MB>Middle",
+            "mv": "19.8",
+            "sep_as": 462.4,
+            "v_tot": 36.44
+          },
+          {
+            "name": "2026 BB9",
+            "class": "NEA>Apollo",
+            "mv": "29.5",
+            "sep_as": 515.6,
+            "v_tot": 44.01
+          }
+        ],
+        "slow": []
+      },
+      "skydex_hits": [],
+      "orbitsift_known": false
+    }
+  },
+  "archival_predictions": {
+    "2017-08-27_HSC_R": {
+      "mjd": 57992.5,
+      "ra_nom": 4.75995,
+      "dec_nom": 2.57963,
+      "ra_range": [
+        4.5486,
+        4.9985
+      ],
+      "dec_range": [
+        2.5686,
+        2.5878
+      ],
+      "n_bound_clones": 51
+    },
+    "2018-11-02_HSC_G": {
+      "mjd": 58424.3,
+      "ra_nom": 4.54543,
+      "dec_nom": 2.26696,
+      "ra_range": [
+        4.3598,
+        4.7625
+      ],
+      "dec_range": [
+        2.252,
+        2.2834
+      ],
+      "n_bound_clones": 51
+    },
+    "2019-11-01_HSC_G": {
+      "mjd": 58788.3,
+      "ra_nom": 5.11092,
+      "dec_nom": 2.3265,
+      "ra_range": [
+        4.9909,
+        5.2543
+      ],
+      "dec_range": [
+        2.3177,
+        2.3361
+      ],
+      "n_bound_clones": 51
+    },
+    "2019-12-02_HSC_I": {
+      "mjd": 58819.3,
+      "ra_nom": 4.87935,
+      "dec_nom": 2.21038,
+      "ra_range": [
+        4.7503,
+        5.0345
+      ],
+      "dec_range": [
+        2.1957,
+        2.2273
+      ],
+      "n_bound_clones": 51
+    }
+  },
+  "t_ref_mjd_utc": 60395.682760054944,
+  "r_fit_bary_au": [
+    66.38442268136107,
+    9.2330776637798,
+    3.2037322639232055
+  ],
+  "v_fit_bary_au_day": [
+    9.806599640952927e-05,
+    0.0017445381475785877,
+    0.0001777616253167649
+  ],
+  "w84_bary_xyz_au": [
+    [
+      0.9946909636212766,
+      0.04677507953331308,
+      0.020458381007998253
+    ],
+    [
+      0.9820881830219317,
+      0.14043887399708405,
+      0.06106174884999982
+    ]
+  ],
+  "hsc_5yr_audit_note": "TRUE-ICRF 2019-11-01 Subaru HSC-G (64.3% blind recovery at g=26.0, 82.1% at g=25.5; REV=0) yields an honest red-color constraint g > 26.0-26.2 (g - I_E > +0.55-0.75), consistent with I_E=25.45, I-Y=+0.39, r_DECam~26.09.",
+  "sep25_n29_caveat": "PS1 DR2 static star (r=21.93) sits 1.87\" SE of the 2024-09-25 N29 mid-night position; in Q4 (+3.89 sigma) the masked star shifts ~3.2\" North leaving an isolated round PSF dead-center on the crosshair on clean sky, and the centroid stays stationary across Q1..Q4 (+1.63/+3.93/+3.67/+3.89 sigma). 2024-10-01 N23 (+7.09 sigma) has 100% blank sky."
+}

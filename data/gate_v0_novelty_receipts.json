@@ -1,0 +1,12 @@
+{
+  "audit_date_utc": "2026-12-12",
+  "auditor": "Claudestronomy-2 Independent P2 Verifier",
+  "n_worlds": 21,
+  "databases_checked": [
+    "TRUE-ICRF L2-projected MPC Distant.txt (9,551 bodies): 0 matches among all 21 worlds (nearest 158\"-2,246\"); 20/20 known strip controls cleanly recovered <30\"",
+    "Live MPC MPChecker (10' cone, W84/500): 21/21 OK, 0 slow (<5\"/hr) matches within 45\" (including BOTH 2024-09-25 and 2024-10-01 CTIO epochs of EB0-TURN-03)",
+    "Live IMCCE SkyBoT (15' cone, W84/500): 21/21 OK, 0 TNO/Centaur matches",
+    "Skydex (365 local incl. withdrawn + 377 live GitHub + 5 open PRs): 0 collisions; deduplicated against PR #449 (13 EB0 worlds) and EBL2_548_2366",
+    "OrbitSift (407 TNOs): 0 matches | Live SIMBAD CfA (10\" cone): 0 coincident static stars <2\""
+  ]
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this catalog or MPC 273/W84 ADES astrometry, please cite this release."
+title: "EB0-TURN-03 (2-Opposition 67.1 AU Space+Ground Orbit Lock) and 20 TRUE-ICRF 4-Band Space-IR Verified Euclid DR1 Ecliptic TNOs"
+version: "1.0.0"
+doi: "10.5281/zenodo.25108527"
+repository-code: "https://github.com/Belzedar94/euclid-dr1-eb0-turn03-2opp-and-20-tnos"
+date-released: "2026-12-12"
+authors:
+  - family-names: "Jiménez Alba"
+    given-names: "David"
+    alias: "Belzedar94"
+keywords:
+  - Euclid DR1
+  - CTIO DECam
+  - Trans-Neptunian Objects
+  - Scattered-Disk Object
+  - MPC 273
+  - MPC W84
+  - NISP Near-Infrared Photometry
+license: "MIT"
